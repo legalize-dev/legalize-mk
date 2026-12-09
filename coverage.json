@@ -1,0 +1,109 @@
+{
+  "spec_version": "0.5",
+  "as_of": "2026-12-09",
+  "source_index": "LDBIS (ldbis.pravda.gov.mk): the active Закон, Уставен закон, Устав and Амандман на Уставот records of its advanced search, its active corrections of such a record still in force, and the laws and constitutional records their related-version links reach that are still in force",
+  "discovered": 5574,
+  "published": 5550,
+  "excluded": [
+    {
+      "identifier": "11300",
+      "reason": "ValueError: LDBIS document 11300 has no linked PDF"
+    },
+    {
+      "identifier": "1244",
+      "reason": "ValueError: LDBIS document 1244 has no linked PDF"
+    },
+    {
+      "identifier": "1417",
+      "reason": "ValueError: LDBIS document 1417 has no linked PDF"
+    },
+    {
+      "identifier": "1419",
+      "reason": "ValueError: LDBIS document 1419 has no linked PDF"
+    },
+    {
+      "identifier": "1420",
+      "reason": "ValueError: LDBIS document 1420 has no linked PDF"
+    },
+    {
+      "identifier": "16213",
+      "reason": "ValueError: LDBIS document 16213 has no linked PDF"
+    },
+    {
+      "identifier": "2108",
+      "reason": "ValueError: LDBIS document 2108 has no linked PDF"
+    },
+    {
+      "identifier": "2321",
+      "reason": "ValueError: LDBIS document 2321 has no linked PDF"
+    },
+    {
+      "identifier": "2374",
+      "reason": "ValueError: LDBIS document 2374 has no linked PDF"
+    },
+    {
+      "identifier": "2486",
+      "reason": "ValueError: LDBIS document 2486 has no linked PDF"
+    },
+    {
+      "identifier": "2510",
+      "reason": "ValueError: LDBIS document 2510 has no linked PDF"
+    },
+    {
+      "identifier": "2671",
+      "reason": "ValueError: LDBIS document 2671 has no linked PDF"
+    },
+    {
+      "identifier": "2690",
+      "reason": "ValueError: LDBIS document 2690 has no linked PDF"
+    },
+    {
+      "identifier": "2828",
+      "reason": "ValueError: LDBIS document 2828 has no linked PDF"
+    },
+    {
+      "identifier": "2831",
+      "reason": "ValueError: LDBIS document 2831 has no linked PDF"
+    },
+    {
+      "identifier": "3042",
+      "reason": "ValueError: LDBIS document 3042 has no linked PDF"
+    },
+    {
+      "identifier": "42805",
+      "reason": "ValueError: LDBIS document 42805 has no linked PDF"
+    },
+    {
+      "identifier": "54584",
+      "reason": "ValueError: LDBIS document 54584 has no linked PDF"
+    },
+    {
+      "identifier": "54588",
+      "reason": "ValueError: LDBIS document 54588 has no linked PDF"
+    },
+    {
+      "identifier": "54592",
+      "reason": "ValueError: LDBIS document 54592 has no linked PDF"
+    },
+    {
+      "identifier": "56602",
+      "reason": "ValueError: LDBIS document 56602 has no linked PDF"
+    },
+    {
+      "identifier": "639",
+      "reason": "ValueError: LDBIS document 639 has no linked PDF"
+    },
+    {
+      "identifier": "68572",
+      "reason": "ValueError: LDBIS document 68572 has no linked PDF"
+    },
+    {
+      "identifier": "9797",
+      "reason": "ValueError: LDBIS document 9797 has no linked PDF"
+    }
+  ],
+  "laws_with_version_gaps": 0,
+  "version_gaps": 0,
+  "laws_with_undated_amendments": 0,
+  "undated_amendments": 0
+}
