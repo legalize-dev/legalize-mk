@@ -2,8 +2,8 @@
   "spec_version": "0.5",
   "as_of": "2026-12-09",
   "source_index": "LDBIS (ldbis.pravda.gov.mk): the active Закон, Уставен закон, Устав and Амандман на Уставот records of its advanced search, its active corrections of such a record still in force, and the laws and constitutional records their related-version links reach that are still in force",
-  "discovered": 5574,
-  "published": 5550,
+  "discovered": 5575,
+  "published": 5544,
   "excluded": [
     {
       "identifier": "11300",
@@ -12,6 +12,10 @@
     {
       "identifier": "1244",
       "reason": "ValueError: LDBIS document 1244 has no linked PDF"
+    },
+    {
+      "identifier": "13541",
+      "reason": "ValueError: LDBIS PDF for RM-2007-30-13541 is a different law (Закон за јавните патишта)"
     },
     {
       "identifier": "1417",
@@ -66,8 +70,24 @@
       "reason": "ValueError: LDBIS document 2831 has no linked PDF"
     },
     {
+      "identifier": "29332",
+      "reason": "ValueError: LDBIS PDF for RM-2013-120-29332 is a different law (Закон за индустриски - зелени зони, gazette 119/2013)"
+    },
+    {
+      "identifier": "29334",
+      "reason": "ValueError: LDBIS PDF for RM-2013-120-29334 is a different law (Закон за поддршка на домашната музичка продукција, gazette 119/2013)"
+    },
+    {
       "identifier": "3042",
       "reason": "ValueError: LDBIS document 3042 has no linked PDF"
+    },
+    {
+      "identifier": "39342",
+      "reason": "ValueError: LDBIS PDF for RM-2015-192-39342 is a different law (Закон за безбедност и здравје при работа)"
+    },
+    {
+      "identifier": "42741",
+      "reason": "ValueError: LDBIS PDF for RM-2018-64-42741 is not Macedonian Cyrillic (Albanian PDF on Macedonian card)"
     },
     {
       "identifier": "42805",
@@ -86,6 +106,10 @@
       "reason": "ValueError: LDBIS document 54592 has no linked PDF"
     },
     {
+      "identifier": "55866",
+      "reason": "ValueError: LDBIS PDF for RSM-2021-103-55866 is not Macedonian Cyrillic (Albanian PDF on Macedonian card)"
+    },
+    {
       "identifier": "56602",
       "reason": "ValueError: LDBIS document 56602 has no linked PDF"
     },
@@ -96,6 +120,10 @@
     {
       "identifier": "68572",
       "reason": "ValueError: LDBIS document 68572 has no linked PDF"
+    },
+    {
+      "identifier": "73713",
+      "reason": "ValueError: LDBIS PDF for RSM-2026-96-73713 is not Macedonian Cyrillic (Albanian PDF on Macedonian card)"
     },
     {
       "identifier": "9797",

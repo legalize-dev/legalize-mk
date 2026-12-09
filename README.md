@@ -4,14 +4,13 @@
 
 Each law is a file; each reform is a commit dated to the real official publication date. The `git log` of any law shows its full history — when it was enacted, which articles changed and by which norm.
 
-Овој репозиториум ги собира објавените документи што ги изложува LDBIS, вклучително закони, уставни закони, Уставот, амандмани на Уставот и други видови акти. Текстот се извлекува од HTML и од скенирани PDF документи со OCR кога нема машински текст, со задржување на табели каде што е можно.
+Овој репозиториум ги собира важечките закони, уставни закони, Уставот и амандманите на Уставот што ги изложува LDBIS (вклучително и нивните исправки). Текстот се извлекува од PDF датотеки (машински текст и OCR за скенирани PDF датотеки), со задржување на табели каде што е можно.
 
 ## What's inside
 
-- **Закони** (`RSM-YYYY-NN-NNNNN.md`) — `mk/RSM-2025-74-69995.md`
-- **Уставни закони** (`RSM-YYYY-NN-NNNNN.md`) — `mk/RSM-2019-208-50636.md`
-- **Устав и амандмани на Уставот** (`RSM-YYYY-NN-NNNNN.md`) — `mk/RM-2018-64-42721.md`
-- **Други акти** (`RSM-YYYY-NN-NNNNN.md`) — `mk/RM-2018-52-42695.md`
+- **Закони** (`RSM-YYYY-NN-NNNNN.md`) — `mk/c4/RSM-2025-74-69995.md`
+- **Уставни закони** (`RSM-YYYY-NN-NNNNN.md`) — `mk/43/RSM-2019-208-50636.md`
+- **Устав и амандмани на Уставот** (`RSM-YYYY-NN-NNNNN.md`) — `mk/12/RM-2018-64-42721.md`
 
 ## Data source
 
